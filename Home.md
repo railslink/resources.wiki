@@ -9,5 +9,5 @@ We have connected to https://slackline.io/shared_channels and mapped some our ch
 > `#startup-projects` to `#product-talk`  
 > `#work` to `#jobs-ruby-and-rails`  
 > `#frontend` to `#frontend`  
-> `mobile-dev` to `#mobile-development`  
+> `#mobile-dev` to `#mobile-development`  
 
