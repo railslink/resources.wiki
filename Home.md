@@ -28,7 +28,7 @@ http://api.rubyonrails.org/
 
 Screencasts:  
 https://gorails.com/  
-http://www.rubytapas.com/
+http://www.rubytapas.com/ (free: http://www.rubytapas.com/episodes?filter=free)
 http://rails4.codeschool.com/videos  
 https://www.destroyallsoftware.com/screencasts/catalog (paid)  
 http://railscasts.com/ (outdated but still best resource)  
