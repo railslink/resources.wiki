@@ -22,9 +22,9 @@ We have connected to https://slackline.io/shared_channels and mapped some our ch
 
 Starting point:  
 http://guides.rubyonrails.org/getting_started.html  
-http://api.rubyonrails.org/  
 https://www.railstutorial.org (free: https://www.railstutorial.org/book)  
 http://rubykoans.com/  
+http://api.rubyonrails.org/  
 
 Screencasts:  
 https://gorails.com/  
