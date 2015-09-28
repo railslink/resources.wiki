@@ -41,7 +41,11 @@ https://www.learnhowtoprogram.com/table-of-contents
 http://robots.thoughtbot.com/  
 http://rubylearning.com/blog/  
 http://chrisholtz.com/  
-http://about.avdi.org/   
+http://about.avdi.org/
+
+Newsletters:
+http://rubyweekly.com/
+http://greenruby.org/
 
 Ruby on Rails Books:  
 https://www.railstutorial.org/book  
