@@ -21,45 +21,45 @@ We have connected to https://slackline.io/shared_channels and mapped some our ch
 # Guide to learn Ruby on Rails
 
 Starting point:  
-http://guides.rubyonrails.org/getting_started.html  
-https://www.railstutorial.org (free: https://www.railstutorial.org/book)  
-http://rubykoans.com/  
-http://api.rubyonrails.org/  
+* http://guides.rubyonrails.org/getting_started.html  
+* https://www.railstutorial.org (free: https://www.railstutorial.org/book)  
+* http://rubykoans.com/  
+* http://api.rubyonrails.org/  
 
 Screencasts:  
-https://gorails.com/  
-http://www.rubytapas.com/ (free: http://www.rubytapas.com/episodes?filter=free)
-http://rails4.codeschool.com/videos  
-https://www.destroyallsoftware.com/screencasts/catalog (paid)  
-http://railscasts.com/ (outdated but still best resource)  
+* https://gorails.com/  
+* http://www.rubytapas.com/ (free: http://www.rubytapas.com/episodes?filter=free)
+* http://rails4.codeschool.com/videos  
+* https://www.destroyallsoftware.com/screencasts/catalog (paid)  
+* http://railscasts.com/ (outdated but still best resource)  
 
 Snippets/Commands  
-http://jacopretorius.net/2014/02/all-rails-db-rake-tasks-and-what-they-do.html  
+* http://jacopretorius.net/2014/02/all-rails-db-rake-tasks-and-what-they-do.html  
 
 Blog/Articles:  
-https://www.learnhowtoprogram.com/table-of-contents  
-http://robots.thoughtbot.com/  
-http://rubylearning.com/blog/  
-http://chrisholtz.com/  
-http://about.avdi.org/
+* https://www.learnhowtoprogram.com/table-of-contents  
+* http://robots.thoughtbot.com/  
+* http://rubylearning.com/blog/  
+* http://chrisholtz.com/  
+* http://about.avdi.org/
 
 Newsletters:
-http://rubyweekly.com/
-http://greenruby.org/
+* http://rubyweekly.com/
+* http://greenruby.org/
 
 Ruby on Rails Books:  
-https://www.railstutorial.org/book  
-http://www.poodr.com/  
-https://github.com/nslocum/design-patterns-in-ruby  
-http://patshaughnessy.net/ruby-under-a-microscope  
-https://leanpub.com/multi-tenancy-rails  
-http://designpatternsinruby.com/  
-http://www.confidentruby.com/  
+* https://www.railstutorial.org/book  
+* http://www.poodr.com/  
+* https://github.com/nslocum/design-patterns-in-ruby  
+* http://patshaughnessy.net/ruby-under-a-microscope  
+* https://leanpub.com/multi-tenancy-rails  
+* http://designpatternsinruby.com/  
+* http://www.confidentruby.com/  
 
 General Books:  
-http://regex.info/book.html  
-http://martinfowler.com/books/refactoring.html  
-The passionate programmer - by Chad Fowler (can’t find a generic link) 
+* http://regex.info/book.html  
+* http://martinfowler.com/books/refactoring.html  
+* The passionate programmer - by Chad Fowler (can’t find a generic link) 
 
 Functional Programing books:  
-http://drboolean.gitbooks.io/mostly-adequate-guide/  
+* http://drboolean.gitbooks.io/mostly-adequate-guide/  
