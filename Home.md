@@ -8,13 +8,13 @@ Welcome to the resources wiki!
 
 # Slacklinke.io shared channels
 
-We have connected to https://slackline.io/shared_channels and mapped some our channels, below you can find mappings
+We have connected to https://slackline.io/community_channels and mapped some our channels, below you can find mappings
 
-> `#coding` to `#rails`  
-> `#startup-projects` to `#product-talk`  
-> `#work` to `#jobs-ruby-and-rails`  
-> `#frontend` to `#frontend`  
-> `#mobile-dev` to `#mobile-development`  
+> `#coding` to `[#rails](https://slackline.io/shared_channels/rails)`  
+> `#startup-projects` to `[#product-talk](https://slackline.io/shared_channels/startup-projects)`  
+> `#work` to `[#jobs-ruby-and-rails](https://slackline.io/shared_channels/jobs-ruby-and-rails)`  
+> `#frontend` to `[#frontend](https://slackline.io/shared_channels/frontend)`  
+> `#mobile-dev` to `[#mobile-development](https://slackline.io/shared_channels/mobile-dev)`  
 
 
 
