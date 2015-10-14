@@ -24,7 +24,8 @@ Starting point:
 * http://guides.rubyonrails.org/getting_started.html  
 * https://www.railstutorial.org (free: https://www.railstutorial.org/book)  
 * http://rubykoans.com/  
-* http://api.rubyonrails.org/  
+* http://api.rubyonrails.org/ 
+* https://github.com/bbatsov/ruby-style-guide 
 
 Screencasts:  
 * https://gorails.com/  
