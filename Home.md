@@ -26,6 +26,7 @@ Starting point:
 * http://rubykoans.com/  
 * http://api.rubyonrails.org/ 
 * https://github.com/bbatsov/ruby-style-guide 
+* https://github.com/franzejr/ruby-tricks
 
 Screencasts:  
 * https://gorails.com/  
