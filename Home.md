@@ -44,6 +44,7 @@ Blog/Articles:
 * http://rubylearning.com/blog/  
 * http://chrisholtz.com/  
 * http://about.avdi.org/
+* http://jakeyesbeck.com/
 
 Newsletters:
 * http://rubyweekly.com/
