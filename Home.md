@@ -20,26 +20,25 @@ We have connected to https://slackline.io/community_channels and mapped some our
 
 # Guide to learn Ruby on Rails
 
-Starting point:  
+## Starting point:  
 * http://guides.rubyonrails.org/getting_started.html  
 * https://www.railstutorial.org (free: https://www.railstutorial.org/book)  
 * http://rubykoans.com/  
 * http://api.rubyonrails.org/ 
 * https://github.com/bbatsov/ruby-style-guide 
 * https://github.com/franzejr/ruby-tricks
-* http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
 
-Screencasts:  
+## Screencasts:  
 * https://gorails.com/  
 * http://www.rubytapas.com/ (free: http://www.rubytapas.com/episodes?filter=free)
 * http://rails4.codeschool.com/videos  
 * https://www.destroyallsoftware.com/screencasts/catalog (paid)  
 * http://railscasts.com/ (outdated but still best resource)  
 
-Snippets/Commands  
+## Snippets/Commands  
 * http://jacopretorius.net/2014/02/all-rails-db-rake-tasks-and-what-they-do.html  
 
-Blog/Articles:  
+## Worth reading blogs
 * https://www.learnhowtoprogram.com/table-of-contents  
 * http://robots.thoughtbot.com/  
 * http://rubylearning.com/blog/  
@@ -47,7 +46,10 @@ Blog/Articles:
 * http://about.avdi.org/
 * http://jakeyesbeck.com/
 
-Newsletters:
+## Worth reading articles
+http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
+
+## Newsletters:
 * http://rubyweekly.com/
 * http://greenruby.org/
 
