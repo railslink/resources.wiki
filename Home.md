@@ -27,6 +27,7 @@ Starting point:
 * http://api.rubyonrails.org/ 
 * https://github.com/bbatsov/ruby-style-guide 
 * https://github.com/franzejr/ruby-tricks
+* http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
 
 Screencasts:  
 * https://gorails.com/  
