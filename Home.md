@@ -53,8 +53,9 @@ http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord
 * http://rubyweekly.com/
 * http://greenruby.org/
 
-Ruby on Rails Books:  
-* https://www.railstutorial.org/book  
+## Ruby on Rails Books:  
+* https://www.railstutorial.org/book 
+* Thttps://www.manning.com/books/the-well-grounded-rubyist-second-edition
 * http://www.poodr.com/  
 * https://github.com/nslocum/design-patterns-in-ruby  
 * http://patshaughnessy.net/ruby-under-a-microscope  
