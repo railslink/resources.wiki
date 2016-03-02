@@ -48,6 +48,7 @@ We have connected to https://slackline.io/community_channels and mapped some our
 
 ## Worth reading articles
 http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
+https://robots.thoughtbot.com/write-reliable-asynchronous-integration-tests-with-capybara
 
 ## Newsletters:
 * http://rubyweekly.com/
