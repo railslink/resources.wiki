@@ -56,7 +56,7 @@ https://robots.thoughtbot.com/write-reliable-asynchronous-integration-tests-with
 
 ## Ruby on Rails Books:  
 * https://www.railstutorial.org/book 
-* Thttps://www.manning.com/books/the-well-grounded-rubyist-second-edition
+* https://www.manning.com/books/the-well-grounded-rubyist-second-edition
 * http://www.poodr.com/  
 * https://github.com/nslocum/design-patterns-in-ruby  
 * http://patshaughnessy.net/ruby-under-a-microscope  
