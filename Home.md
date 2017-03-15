@@ -76,7 +76,7 @@ slackline messages are relayed between different slack teams using a BOT integra
 General Books:  
 * http://regex.info/book.html  
 * http://martinfowler.com/books/refactoring.html  
-* The passionate programmer - by Chad Fowler (can’t find a generic link) 
+* https://pragprog.com/titles/cfcar2/the-passionate-programmer
 
 Functional Programing books:  
 * http://drboolean.gitbooks.io/mostly-adequate-guide/  
