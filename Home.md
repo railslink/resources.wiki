@@ -48,7 +48,6 @@ Our main rule for this community is _"BE KIND"_ and we believe if we adhere to t
 
 ## Newsletters:
 * http://rubyweekly.com/
-* http://greenruby.org/
 
 ## Ruby on Rails Books:  
 * https://www.railstutorial.org/book 
