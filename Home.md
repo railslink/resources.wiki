@@ -14,19 +14,6 @@ Our main rule for this community is _"BE KIND"_ and we believe if we adhere to t
 * In any case do not use `@everyone`, `@channel`, `@group` or `@here`
 * Exceptions are Team owners and admins can distribute notifications but be respectful
 
-# Slackline.io shared channels
-
-We have connected to https://slackline.io/community_channels and mapped some our channels, below you can find mappings
-
-* `#coding` to [`#rails`](https://slackline.io/shared_channels/rails)
-* `#startup-projects` to [`#product-talk`](https://slackline.io/shared_channels/product-talk)
-* `#work` to [`#jobs-ruby-and-rails`](https://slackline.io/shared_channels/jobs-ruby-and-rails)
-* `#frontend` to [`#frontend`](https://slackline.io/shared_channels/frontend)
-* `#mobile-dev` to [`#mobile-development`](https://slackline.io/shared_channels/mobile-development)
-
-slackline messages are relayed between different slack teams using a BOT integration, but you will see the username, avatar, and the name of the slack team in the bot message so you can converse relatively seamlessly. we do not have DM support via slackline so sometimes exchanging contact info such as emails is needed.
-
-
 # Guide to learn Ruby on Rails
 
 ## Starting point:  
