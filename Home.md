@@ -14,6 +14,10 @@ Our main rule for this community is _"BE KIND"_ and we believe if we adhere to t
 * In any case do not use `@everyone`, `@channel`, `@group` or `@here`
 * Exceptions are Team owners and admins can distribute notifications but be respectful
 
+# This Team is Publicly Archived
+
+Every public channel of this slack team is publicly archived at https://rubyonrails-link.slackarchive.io/. Please keep this in mind when posting as once posted it's available for all to see, indefinitely.
+
 # Guide to learn Ruby on Rails
 
 ## Starting point:  
