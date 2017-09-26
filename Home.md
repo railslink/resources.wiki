@@ -45,6 +45,7 @@ Every public channel of this slack team is publicly archived at https://rubyonra
 * http://chrisholtz.com/  
 * http://about.avdi.org/
 * http://jakeyesbeck.com/
+* http://rubyguides.com/
 
 ## Worth reading articles
 * http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
