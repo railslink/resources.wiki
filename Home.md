@@ -27,6 +27,7 @@ Every public channel of this slack team is publicly archived at https://rubyonra
 * http://api.rubyonrails.org/ 
 * https://github.com/bbatsov/ruby-style-guide 
 * https://github.com/franzejr/ruby-tricks
+* https://rubymonk.com/
 
 ## Screencasts:  
 * https://gorails.com/  
@@ -53,6 +54,7 @@ Every public channel of this slack team is publicly archived at https://rubyonra
 
 ## Newsletters:
 * http://rubyweekly.com/
+* https://rails-weekly.ongoodbits.com/
 
 ## Ruby on Rails Books:  
 * https://www.railstutorial.org/book 
