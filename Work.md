@@ -7,3 +7,4 @@
 * https://stackoverflow.com/jobs
 * https://jobs.rubynow.com/
 * https://www.railsjobs.io
+* http://rails.42jobs.io/
