@@ -36,6 +36,7 @@ Every public channel of this slack team is publicly archived at https://rubyonra
 * https://www.destroyallsoftware.com/screencasts/catalog (paid)  
 * http://railscasts.com/ (outdated but still best resource)  
 * https://www.driftingruby.com/
+* https://rubythursday.com/episodes
 
 ## Snippets/Commands  
 * http://jacopretorius.net/2014/02/all-rails-db-rake-tasks-and-what-they-do.html  
