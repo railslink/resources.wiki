@@ -49,6 +49,25 @@ Every public channel of this slack team is publicly archived at https://rubyonra
 * http://about.avdi.org/
 * http://jakeyesbeck.com/
 * http://rubyguides.com/
+* http://blog.arkency.com/
+* https://www.rubypigeon.com/
+* https://blog.bigbinary.com/
+* http://www.carlosramireziii.com/archive/
+* http://craftingruby.com/
+* http://dustinzeisler.com/
+* https://thomasleecopeland.com/
+* https://karolgalanciak.com/blog/
+* https://everydayrails.com/
+* https://www.justinweiss.com/
+* https://mlomnicki.com/
+* https://pawelniewiadomski.com/
+* https://railsguides.net/
+* https://rubyclarity.com/
+* https://medium.com/rubyinside
+* http://rubyblog.pro/
+* http://ryanbigg.com/blog
+* https://thepugautomatic.com/
+* https://object.io/
 
 ## Worth reading articles
 * http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
