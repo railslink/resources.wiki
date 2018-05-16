@@ -8,7 +8,9 @@
 * https://jobs.rubynow.com/
 * https://www.railsjobs.io
 * http://rails.42jobs.io/
+* Consolidated list of remote sites: https://userinterfacing.com/here-is-the-full-list-of-my-50-remote-job-sites/
 
 ## Interview Practice
 * https://www.pramp.com/
 * https://www.skilledinc.com/mentor
+* https://interviewing.io/
