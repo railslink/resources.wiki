@@ -1,4 +1,3 @@
-
 # Precautions
 
 - Review all code that uses the sql `GROUP BY`. Mysql is liberal with GROUP BY (until 5.7) - it allows you to select a column that is *not* part of the GROUP BY clause, which is incorrect. Postgresql doesn't allow this. 
