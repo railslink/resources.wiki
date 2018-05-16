@@ -1,5 +1,3 @@
-# Guide to learn Ruby on Rails
-
 ## Starting point:  
 * http://guides.rubyonrails.org/getting_started.html  
 * https://www.railstutorial.org (free: https://www.railstutorial.org/book)  
