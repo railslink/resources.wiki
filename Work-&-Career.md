@@ -7,7 +7,7 @@
 * https://stackoverflow.com/jobs
 * https://jobs.rubynow.com/
 * https://www.railsjobs.io
-* http://rails.42jobs.io/
+* https://rails.42jobs.io/
 * Consolidated list of remote sites: https://userinterfacing.com/here-is-the-full-list-of-my-50-remote-job-sites/
 
 ## Interview Practice
