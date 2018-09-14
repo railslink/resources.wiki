@@ -9,6 +9,8 @@
 
 ## Screencasts:  
 * https://gorails.com/  
+* https://www.codemy.net/sets/rails-foundation
+* https://www.codemy.net/sets/rails-api
 * http://www.rubytapas.com/ (free: http://www.rubytapas.com/episodes?filter=free)
 * http://rails4.codeschool.com/videos  
 * https://www.destroyallsoftware.com/screencasts/catalog (paid)  
