@@ -53,6 +53,9 @@
 * http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
 * https://robots.thoughtbot.com/write-reliable-asynchronous-integration-tests-with-capybara
 
+## Other curated resource lists
+* https://github.com/andrewmcodes/ruby-rails-resources
+
 ## Newsletters:
 * http://rubyweekly.com/
 * https://rails-weekly.ongoodbits.com/
