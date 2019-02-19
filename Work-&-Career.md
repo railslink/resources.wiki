@@ -6,9 +6,9 @@
 * https://angel.co/
 * https://stackoverflow.com/jobs
 * https://jobs.rubynow.com/
-* https://www.railsjobs.io
 * https://rails.42jobs.io/
 * Consolidated list of remote sites: https://userinterfacing.com/here-is-the-full-list-of-my-50-remote-job-sites/
+* 900+ remote sites: https://docs.google.com/spreadsheets/d/1TLJSlNxCbwRNxy14Toe1PYwbCTY7h0CNHeer9J0VRzE/edit?usp=sharing
 
 ## Interview Practice
 * https://www.pramp.com/
