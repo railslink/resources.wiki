@@ -5,7 +5,7 @@
 
 # Features to use
 
-- Db-migrations are transnational in Postgres. This means, if a migration fails, it is rolled back entirely. This is a big win. (Nothing needs to be done to use this. Added just so we can be thankful)
+- Database migrations are transactional in Postgres. This means, if a migration fails, it is rolled back entirely. This is a big win. (Nothing needs to be done to use this. Added just so we can be thankful)
 - `INET` columns - a column type to store IP addresses 
 - The UUID - if you need ids beyond the INT range or want count obfuscation
 - Partial indexes - useful for things like soft-delete. The index considers only the active rows. Results in better/faster indexing
