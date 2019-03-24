@@ -6,6 +6,7 @@
 * https://github.com/bbatsov/ruby-style-guide 
 * https://github.com/franzejr/ruby-tricks
 * https://rubymonk.com/
+* https://www.theodinproject.com/
 
 ## Screencasts:  
 * https://gorails.com/  
@@ -14,7 +15,7 @@
 * http://www.rubytapas.com/ (free: http://www.rubytapas.com/episodes?filter=free)
 * http://rails4.codeschool.com/videos  
 * https://www.destroyallsoftware.com/screencasts/catalog (paid)  
-* http://railscasts.com/ (outdated but still best resource)  
+* http://railscasts.com/ (outdated but still good)  
 * https://www.driftingruby.com/
 * https://rubythursday.com/episodes
 * https://thoughtbot.com/upcase
@@ -22,7 +23,7 @@
 ## Snippets/Commands  
 * http://jacopretorius.net/2014/02/all-rails-db-rake-tasks-and-what-they-do.html  
 
-## Worth reading blogs
+## Blogs
 * https://www.learnhowtoprogram.com/table-of-contents  
 * http://robots.thoughtbot.com/  
 * http://rubylearning.com/blog/  
@@ -50,12 +51,14 @@
 * https://thepugautomatic.com/
 * https://object.io/
 
-## Worth reading articles
+## Noteworthy Articles
 * http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
 * https://robots.thoughtbot.com/write-reliable-asynchronous-integration-tests-with-capybara
 
 ## Other curated resource lists
 * https://github.com/andrewmcodes/ruby-rails-resources
+* https://awesome-ruby.com/
+* https://www.ruby-toolbox.com/
 
 ## Newsletters:
 * http://rubyweekly.com/
@@ -64,17 +67,21 @@
 ## Ruby on Rails Books:  
 * https://www.railstutorial.org/book 
 * https://www.manning.com/books/the-well-grounded-rubyist-second-edition
-* http://www.poodr.com/  
+* http://www.poodr.com/
 * https://github.com/nslocum/design-patterns-in-ruby  
 * http://patshaughnessy.net/ruby-under-a-microscope  
 * https://leanpub.com/multi-tenancy-rails  
 * http://designpatternsinruby.com/  
 * http://www.confidentruby.com/  
 
-General Books:  
+## General Books
 * http://regex.info/book.html  
 * http://martinfowler.com/books/refactoring.html  
 * https://pragprog.com/titles/cfcar2/the-passionate-programmer
 
-Functional Programing books:  
+## Functional Programing books
 * http://drboolean.gitbooks.io/mostly-adequate-guide/  
+
+## Frontend dev learning resources
+* https://javascript.info/
+* https://developer.mozilla.org/en-US/docs/Learn
