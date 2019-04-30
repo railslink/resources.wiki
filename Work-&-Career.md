@@ -2,6 +2,7 @@
 * https://weworkremotely.com/
 * https://remoteok.io/
 * https://www.workingnomads.co/jobs
+* https://workinstartups.com/
 * https://jobspresso.co/
 * https://angel.co/
 * https://stackoverflow.com/jobs
