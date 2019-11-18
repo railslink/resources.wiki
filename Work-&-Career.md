@@ -9,6 +9,7 @@
 * https://jobs.rubynow.com/
 * https://rails.42jobs.io/
 * https://remotive.io/find-a-remote-job/
+* https://swissdevjobs.ch/
 
 ## Lists of Job Sites
 * Consolidated list of remote sites: https://userinterfacing.com/here-is-the-full-list-of-my-50-remote-job-sites/
