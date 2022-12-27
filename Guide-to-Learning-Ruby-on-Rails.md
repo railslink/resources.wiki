@@ -10,6 +10,7 @@
 
 ## Screencasts:  
 * https://gorails.com/  
+* https://gorails.com/start (for beginners)
 * https://www.codemy.net/sets/rails-foundation
 * https://www.codemy.net/sets/rails-api
 * http://www.rubytapas.com/ (free: https://www.rubytapas.com/category/freebies/)
