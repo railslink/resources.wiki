@@ -22,3 +22,4 @@
 * https://www.pramp.com/
 * https://www.skilledinc.com/mentor
 * https://interviewing.io/
+* ["Cracking the Coding Interview" by Gayle Laakmann McDowell](https://www.amazon.com/Cracking-Coding-Interview-Programming-Questions/dp/0984782850)
