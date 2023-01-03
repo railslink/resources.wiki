@@ -65,10 +65,10 @@ Otherwise, update the pin, bundle, and run your tests.
 
 ## 2. Upgrade Rails
 
-This step has multiple phases:
-2.1. Upgrade rails gem
-2.3 Update configurations
-2.4 Update defaults
+This step has multiple phases:  
+2.1. Upgrade rails gem  
+2.3 Update configurations  
+2.4 Update defaults  
 
 ### 2.1. Upgrade rails gem
 
@@ -91,7 +91,7 @@ Change the ruby version pinned in the Gemfile to the next major.minor version of
 Fastruby.io maintains a table of the ruby/rails compatibility:
 https://www.fastruby.io/blog/ruby/rails/versions/compatibility-table.html
 
-You can skip patch releases. It is important to upgrade each and every major/minor version one at a time in order. Each one will introduce deprecation warnings that will help inform you about upcoming breaking changes. By clearing out the deprecation warnings at each version, you avoid running into actual errors that would pop up in future versions. The deprecation warnings are usually a much easier guide to follow than the eventual error you'd get if you ignored them.
+You can skip to the latest patch release for each. It is important to upgrade each and every major/minor version one at a time in order. Each one will introduce deprecation warnings that will help inform you about upcoming breaking changes. By clearing out the deprecation warnings at each version, you avoid running into actual errors that would pop up in future versions. The deprecation warnings are usually a much easier guide to follow than the eventual error you'd get if you ignored them.
 
 > **Anachronistic mismatch between ruby and rails.**
 > 
