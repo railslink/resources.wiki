@@ -167,7 +167,7 @@ This makes quick work of highlighting any new configurations that rails has adde
 
 After you've fixed all your configs. You may also want to run a `bin/rails db:migrate` before you commit -- app:update often adds some migrations to tweak the active_storage tables, or other rails internal tables.
 
-Ok, now double check all your test, and run the server again. Make sure everything is looking good.
+Ok, now double check all your tests, and run the server again. Make sure everything is looking good.
 
 If so, great! If not, time to dig into the documentation related to the configurations that changed.
 
