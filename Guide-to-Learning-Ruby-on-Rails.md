@@ -67,6 +67,7 @@
 
 ## Ruby on Rails Books:  
 * https://www.railstutorial.org/book 
+* https://pine.fm/LearnToProgram/
 * https://www.manning.com/books/the-well-grounded-rubyist-second-edition
 * http://www.poodr.com/
 * https://github.com/nslocum/design-patterns-in-ruby  
