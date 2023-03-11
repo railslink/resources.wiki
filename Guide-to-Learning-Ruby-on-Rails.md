@@ -7,7 +7,7 @@
 * https://github.com/franzejr/ruby-tricks
 * https://rubymonk.com/
 * https://www.theodinproject.com/
-* https://open.appacademy.io/signup/free
+* https://open.appacademy.io/signup/free (login at https://open.appacademy.io/login as https://open.appacademy.io is a redirect)
 
 ## Screencasts:  
 * https://gorails.com/ (paid)
