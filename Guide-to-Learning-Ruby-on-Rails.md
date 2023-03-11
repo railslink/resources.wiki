@@ -77,7 +77,7 @@
 * http://www.poodr.com/
 * https://github.com/nslocum/design-patterns-in-ruby  
 * http://patshaughnessy.net/ruby-under-a-microscope  
-* https://leanpub.com/multi-tenancy-rails  
+* https://leanpub.com/multi-tenancy-rails-2  
 * http://designpatternsinruby.com/  
 * http://www.confidentruby.com/  
 
