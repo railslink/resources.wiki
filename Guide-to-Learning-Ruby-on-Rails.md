@@ -30,7 +30,7 @@
 * https://www.learnhowtoprogram.com/table-of-contents  
 * http://robots.thoughtbot.com/  
 * http://chrisholtz.com/  
-* http://about.avdi.org/
+* https://avdi.codes/
 * http://jakeyesbeck.com/
 * http://rubyguides.com/
 * http://blog.arkency.com/
