@@ -7,6 +7,7 @@
 * https://github.com/franzejr/ruby-tricks
 * https://rubymonk.com/
 * https://www.theodinproject.com/
+* https://open.appacademy.io/signup/free
 
 ## Screencasts:  
 * https://gorails.com/ (paid)
