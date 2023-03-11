@@ -88,7 +88,7 @@
 * https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/
 
 ## Functional Programing books
-* http://drboolean.gitbooks.io/mostly-adequate-guide/  
+* https://github.com/MostlyAdequate/mostly-adequate-guide 
 
 ## Frontend dev learning resources
 * https://javascript.info/
