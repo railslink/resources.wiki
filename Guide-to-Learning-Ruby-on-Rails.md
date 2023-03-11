@@ -24,8 +24,8 @@
 * https://thoughtbot.com/upcase
 
 ## Podcasts
-https://www.therubyonrailspodcast.com/
-https://remoteruby.com/
+* https://www.therubyonrailspodcast.com/
+* https://remoteruby.com/
 
 ## Snippets/Commands  
 * http://jacopretorius.net/2014/02/all-rails-db-rake-tasks-and-what-they-do.html  
