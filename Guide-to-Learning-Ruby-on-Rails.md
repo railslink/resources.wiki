@@ -9,7 +9,8 @@
 * https://www.theodinproject.com/
 
 ## Screencasts:  
-* https://gorails.com/
+* https://gorails.com/ (paid)
+* https://gorails.com/episodes?free=true (free)
 * https://gorails.com/start (for beginners)
 * https://www.codemy.com (paid)
 * https://graceful.dev/ (paid) (previously http://www.rubytapas.com/)
