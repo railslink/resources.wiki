@@ -11,8 +11,8 @@
 ## Screencasts:  
 * https://gorails.com/  
 * https://gorails.com/start (for beginners)
-* https://www.codemy.net/sets/rails-foundation
-* https://www.codemy.net/sets/rails-api
+* https://www.codemy.com/sets/rails-foundation
+* https://www.codemy.com/sets/rails-api
 * https://graceful.dev/ (previously http://www.rubytapas.com/)
 * http://rails4.codeschool.com/videos  
 * https://www.destroyallsoftware.com/screencasts/catalog (paid)  
