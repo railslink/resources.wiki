@@ -14,8 +14,8 @@
 * https://www.codemy.com (paid)
 * https://graceful.dev/ (previously http://www.rubytapas.com/) (paid)
 * https://graceful.dev/courses/the-freebies/ (free)
-* http://rails4.codeschool.com/videos  
-* https://www.destroyallsoftware.com/screencasts/catalog (paid)  
+* https://www.pluralsight.com/courses/code-school-rails-4-patterns (paid) (previously http://rails4.codeschool.com/videos)
+* https://www.destroyallsoftware.com/screencasts/catalog (paid)
 * http://railscasts.com/ (outdated but still good)  
 * https://www.driftingruby.com/
 * https://rubythursday.com/episodes
