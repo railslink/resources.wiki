@@ -9,10 +9,10 @@
 * https://www.theodinproject.com/
 
 ## Screencasts:  
-* https://gorails.com/  
+* https://gorails.com/
 * https://gorails.com/start (for beginners)
 * https://www.codemy.com (paid)
-* https://graceful.dev/ (previously http://www.rubytapas.com/) (paid)
+* https://graceful.dev/ (paid) (previously http://www.rubytapas.com/)
 * https://graceful.dev/courses/the-freebies/ (free)
 * https://www.pluralsight.com/courses/code-school-rails-4-patterns (paid) (previously http://rails4.codeschool.com/videos)
 * https://www.destroyallsoftware.com/screencasts/catalog (paid)
