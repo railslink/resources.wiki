@@ -79,6 +79,7 @@
 * http://regex.info/book.html  
 * http://martinfowler.com/books/refactoring.html  
 * https://pragprog.com/titles/cfcar2/the-passionate-programmer
+* https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/
 
 ## Functional Programing books
 * http://drboolean.gitbooks.io/mostly-adequate-guide/  
