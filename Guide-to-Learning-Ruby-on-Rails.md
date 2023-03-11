@@ -35,7 +35,7 @@
 * http://rubyguides.com/
 * http://blog.arkency.com/
 * https://www.rubypigeon.com/
-* https://blog.bigbinary.com/
+* https://www.bigbinary.com/blog
 * http://www.carlosramireziii.com/archive/
 * http://craftingruby.com/
 * http://dustinzeisler.com/
