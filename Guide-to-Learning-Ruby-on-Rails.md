@@ -13,7 +13,7 @@
 * https://gorails.com/start (for beginners)
 * https://www.codemy.net/sets/rails-foundation
 * https://www.codemy.net/sets/rails-api
-* http://www.rubytapas.com/ (free: https://www.rubytapas.com/category/freebies/)
+* https://graceful.dev/ (previously http://www.rubytapas.com/)
 * http://rails4.codeschool.com/videos  
 * https://www.destroyallsoftware.com/screencasts/catalog (paid)  
 * http://railscasts.com/ (outdated but still good)  
