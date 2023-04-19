@@ -69,6 +69,7 @@
 ## Newsletters:
 * http://rubyweekly.com/
 * https://rails-weekly.ongoodbits.com/
+* https://newsletter.shortruby.com/
 
 ## Ruby on Rails Books:  
 * https://www.railstutorial.org/book 
