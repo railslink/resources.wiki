@@ -71,9 +71,10 @@
 * https://rails-weekly.ongoodbits.com/
 * https://newsletter.shortruby.com/
 
-## Ruby on Rails Books:  
-* https://www.railstutorial.org/book 
+## Ruby & Ruby on Rails Books:  
 * https://pine.fm/LearnToProgram/
+* https://pragprog.com/titles/ruby5/programming-ruby-3-2-5th-edition/
+* https://www.railstutorial.org/book 
 * https://www.manning.com/books/the-well-grounded-rubyist-second-edition
 * http://www.poodr.com/
 * https://github.com/nslocum/design-patterns-in-ruby  
