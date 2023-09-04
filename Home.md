@@ -16,3 +16,6 @@ Our main rule for this community is _"BE KIND"_ and we believe if we adhere to t
 
 # For mode details, please visit below URL
 [https://www.rubyonrails.link/code_of_conduct](https://www.rubyonrails.link/code_of_conduct)
+
+# Join us!
+[https://www.rubyonrails.link/join-now](https://www.rubyonrails.link/join-now)
