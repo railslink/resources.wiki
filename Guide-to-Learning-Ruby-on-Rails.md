@@ -78,7 +78,7 @@
 * https://www.railstutorial.org/book 
 * https://www.manning.com/books/the-well-grounded-rubyist-second-edition
 * http://www.poodr.com/
-* https://github.com/nslocum/design-patterns-in-ruby  
+* https://github.com/borderBite/design-patterns-in-ruby  
 * http://patshaughnessy.net/ruby-under-a-microscope  
 * https://leanpub.com/multi-tenancy-rails-2  
 * http://designpatternsinruby.com/  
