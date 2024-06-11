@@ -14,7 +14,7 @@ Our main rule for this community is _"BE KIND"_ and we believe if we adhere to t
 * In any case do not use `@everyone`, `@channel`, `@group`, or `@here`
 * Exceptions are Team owners and admins can distribute notifications but be respectful
 
-# For mode details, please visit below URL
+# For more details, please visit below URL
 [https://www.rubyonrails.link/code_of_conduct](https://www.rubyonrails.link/code_of_conduct)
 
 # Join us!
