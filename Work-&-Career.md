@@ -8,12 +8,11 @@
 * https://jobspresso.co/
 * https://angel.co/
 * https://stackoverflow.com/jobs
-* https://jobs.rubynow.com/
 * https://rails.42jobs.io/
 * https://remotive.io/find-a-remote-job/
 * https://swissdevjobs.ch/
 * https://www.rubyjobboard.com
-* https://sportekjobs.com/
+* https://jobs.rubyonrails.org/
 
 ## Lists of Job Sites
 * 900+ remote sites: https://docs.google.com/spreadsheets/d/1TLJSlNxCbwRNxy14Toe1PYwbCTY7h0CNHeer9J0VRzE/edit?usp=sharing
