@@ -1,7 +1,3 @@
-# Ruby and Bundler Best Practices Guide
-
-Version 1.2
-
 This document aims to provide comprehensive guidance on security supply-chain best practices when using Ruby and Bundler for package management. It covers:
 
 1. An overview of security features in Ruby and Bundler in the context of supply-chain security
@@ -277,3 +273,6 @@ end
 This approach limits the scope of the modification and reduces the risk of unintended side effects.
 
 Remember to always keep your Ruby version up to date and follow general secure coding practices to maintain the overall security of your Ruby projects.
+
+---
+Based on https://github.com/ossf/package-manager-best-practices/blob/main/published/npm.md
