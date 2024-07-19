@@ -334,18 +334,13 @@ Gemstash is a tool that acts as a local RubyGems server, providing a cache and p
 
 #### Best Practices
 
-1. **Regular updates**: Periodically update your Gemstash cache to ensure you have the latest versions of gems:
-   ```
-   gemstash rake update_cache
-   ```
+1. **Monitoring**: Set up monitoring for your Gemstash server to ensure it's always available.
 
-2. **Monitoring**: Set up monitoring for your Gemstash server to ensure it's always available.
+2. **Backup**: Regularly backup your Gemstash cache to prevent loss of data.
 
-3. **Backup**: Regularly backup your Gemstash cache to prevent loss of data.
+3. **CI/CD Integration**: Configure your CI/CD pipelines to use Gemstash for more reliable builds.
 
-4. **CI/CD Integration**: Configure your CI/CD pipelines to use Gemstash for more reliable builds.
-
-5. **Fallback mechanism**: Configure your systems to fall back to RubyGems.org if Gemstash is unavailable:
+4. **Fallback mechanism**: Configure your systems to fall back to RubyGems.org if Gemstash is unavailable:
    ```ruby
    source "http://localhost:9292"
    source "https://rubygems.org"
