@@ -135,24 +135,24 @@ This approach allows `bundle update` to increase versions according to the speci
 
 #### Exceptions and Special Cases
 
-Some gems don't follow Semantic Versioning (SemVer) and require different pinning strategies:
+Some gems don't follow Semantic Versioning ([SemVer](https://semver.org/)) and require different pinning strategies:
 
-1. **Date-based versioning**: Some gems use date-based version numbers. In these cases, you might pin to a specific year or month:
+1. **Calendar Versioning ([CalVer](https://calver.org/)) versioning**: Some gems use date-based version numbers . In these cases, you might pin to a specific year or month:
 
    ```ruby
-   gem 'aws-sdk', '~> 2.2020'
+   gem 'footty', '~> 2024.5.10'
    ```
 
 2. **Framework-dependent gems**: Some gems version according to the major version of a related framework. For example, the `activerecord-oracle_enhanced-adapter` gem versions track Rails versions:
 
    ```ruby
-   gem 'activerecord-oracle_enhanced-adapter', '~> 6.1.0'  # for Rails 6.1
+   gem 'activerecord-oracle_enhanced-adapter', '~> 7.0.0'
    ```
 
 3. **Rapidly evolving gems**: For gems under active development, you might want to be more permissive:
 
    ```ruby
-   gem 'some_new_gem', '~> 0.2'  # allow minor version updates
+   gem 'some_new_gem', '~> 0.2.0'  # allow minor version updates
    ```
 
 4. **Very stable gems**: For extremely stable gems, you might be comfortable with a more relaxed constraint:
