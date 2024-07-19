@@ -28,6 +28,7 @@ This guide is intended to complement official Ruby and Bundler documentation, no
     - [Publishing](#publishing)
   - [Private Gems](#private-gems)
     - [Using Private Gem Servers](#using-private-gem-servers)
+  - [Resilience against rubygems outages](#resilience-against-rubygems-outages)
   - [Ruby-specific Security Considerations](#ruby-specific-security-considerations)
     - [Refinements vs. Monkeypatching](#refinements-vs-monkeypatching)
 
@@ -304,6 +305,62 @@ To mitigate risks associated with dependency confusion attacks:
 1. Use a private gem server like [Gemfury](https://gemfury.com/) or [Geminabox](https://github.com/geminabox/geminabox) for internal gems.
 2. Configure Bundler to use your private gem server by adding it to your `.gemrc` file or using the `source` directive in your `Gemfile`.
 3. Use gem naming conventions that clearly distinguish your internal gems from public ones.
+
+## Resilience Against RubyGems Outages
+
+### Using Gemstash
+
+Gemstash is a tool that acts as a local RubyGems server, providing a cache and proxy for RubyGems.org. By using Gemstash, you can improve the resilience of your development and deployment processes against potential RubyGems.org outages.
+
+#### Benefits of Gemstash
+
+1. **Faster gem installation**: Gemstash caches gems locally, speeding up subsequent installations.
+2. **Offline access**: Once cached, gems can be accessed even without an internet connection.
+3. **Reduced dependency on RubyGems.org**: Minimizes the impact of RubyGems.org outages on your development and deployment processes.
+4. **Private gem hosting**: Gemstash can also host private gems, providing a centralized gem server for your organization.
+
+#### Setting up Gemstash
+
+1. Install Gemstash:
+   ```
+   gem install gemstash
+   ```
+
+2. Start the Gemstash server:
+   ```
+   gemstash start
+   ```
+
+3. Configure Bundler to use Gemstash as a source. In your `Gemfile`, add:
+   ```ruby
+   source "http://localhost:9292"
+   ```
+
+4. Or, configure Bundler globally:
+   ```
+   bundle config mirror.https://rubygems.org http://localhost:9292
+   ```
+
+#### Best Practices
+
+1. **Regular updates**: Periodically update your Gemstash cache to ensure you have the latest versions of gems:
+   ```
+   gemstash rake update_cache
+   ```
+
+2. **Monitoring**: Set up monitoring for your Gemstash server to ensure it's always available.
+
+3. **Backup**: Regularly backup your Gemstash cache to prevent loss of data.
+
+4. **CI/CD Integration**: Configure your CI/CD pipelines to use Gemstash for more reliable builds.
+
+5. **Fallback mechanism**: Configure your systems to fall back to RubyGems.org if Gemstash is unavailable:
+   ```ruby
+   source "http://localhost:9292"
+   source "https://rubygems.org"
+   ```
+
+By implementing Gemstash, you can significantly improve the reliability of your Ruby development and deployment processes, reducing your dependence on the availability of RubyGems.org.
 
 ## Ruby-specific Security Considerations
 
