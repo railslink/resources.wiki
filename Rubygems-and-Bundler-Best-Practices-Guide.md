@@ -152,7 +152,7 @@ Some gems don't follow Semantic Versioning ([SemVer](https://semver.org/)) and r
 3. **Rapidly evolving gems**: For gems under active development, you might want to be more permissive:
 
    ```ruby
-   gem 'some_new_gem', '~> 0.2.0'  # allow minor version updates
+   gem 'some_new_gem', '~> 0.2'  # allow minor version updates
    ```
 
 4. **Very stable gems**: For extremely stable gems, you might be comfortable with a more relaxed constraint:
