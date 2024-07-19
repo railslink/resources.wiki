@@ -12,8 +12,8 @@ This guide is intended to complement official Ruby and Bundler documentation, no
   - [Table of Contents](#table-of-contents)
   - [CI Configuration](#ci-configuration)
   - [Dependency Management](#dependency-management)
-    - [Intake](#intake)
-    - [Declaration](#declaration)
+    - [Evaluating new Gems](#evaluating-new-gems)
+    - [Gemfile Sources](#gemfile-sources)
     - [Version Pinning in Gemfile](#version-pinning-in-gemfile)
     - [Project Types](#project-types)
     - [Reproducible Installation](#reproducible-installation)
@@ -42,7 +42,7 @@ Follow the principle of least privilege for your CI configuration.
 
 ## Dependency Management
 
-### Intake
+### Evaluating New Gems
 
 Before using a new dependency, assess its origin, trustworthiness, and security posture.
 
@@ -52,7 +52,7 @@ Before using a new dependency, assess its origin, trustworthiness, and security 
 2. Use tools like [Ruby Security](https://rubysec.com/) to check for known vulnerabilities in gems.
 3. Assess the gem's activity, number of contributors, and overall health on platforms like GitHub.
 
-### Declaration
+### Gemfile Sources
 
 In Ruby projects, dependencies are declared in the `Gemfile`. The `Gemfile.lock` file lists all direct and transitive dependencies with their exact versions.
 
