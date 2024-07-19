@@ -122,7 +122,7 @@ Some gems don't follow Semantic Versioning ([SemVer](https://semver.org/)) and r
 2. **Framework-dependent gems**: Some gems version according to the major version of a related framework. For example, the `activerecord-oracle_enhanced-adapter` gem versions track Rails versions:
 
    ```ruby
-   gem 'activerecord-oracle_enhanced-adapter', '~> 7.0.0'
+   gem 'activerecord-oracle_enhanced-adapter', '~> 7.0.0' # follows the major/minor of rails
    ```
 
 3. **Rapidly evolving gems**: For gems under active development, you might want to be more permissive:
