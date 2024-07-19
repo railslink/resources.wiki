@@ -117,10 +117,9 @@ This operator allows for a controlled range of version updates, providing a bala
 
    This locks the gem to the exact version specified, allowing no automatic updates.
 
-3. It is usually best to specify both the major and minor version when using `~>`. This provides a good balance between flexibility and stability. For example:
+3. It is usually best to specify the major, minor, and patch version when using `~>`. This provides a good balance between flexibility and stability. For example:
 
    ```ruby
-   gem 'some_gem', '~> 2.5'  # allows updates to any 2.5.x version, equivalent to '>= 2.5.0' and '< 3.0.0'
    gem 'another_gem', '~> 3.4.2'  # allows updates to any 3.4.x version, equivalent to '>= 3.4.2' and '< 3.5.0'
    ```
 
@@ -128,7 +127,7 @@ This operator allows for a controlled range of version updates, providing a bala
 
    ```ruby
    gem 'stable_gem', '~> 1.0'  # allows updates to any 1.x version, equivalent to '>= 1.0' and '< 2.0'
-   gem 'critical_gem', '~> 2.3.4'  # allows updates only to patch versions, equivalent to '>= 2.3.4' and '< 2.4.0'
+   gem 'critical_gem', '= 2.3.4'  # does not allow even patch updates
    ```
 
 This approach allows `bundle update` to increase versions according to the specified constraints, providing bug fixes and security updates, while major (and potentially minor) changes require manual updates to the Gemfile. Gems pinned with `=` will not be updated automatically at all.
