@@ -101,36 +101,13 @@ This operator allows for a controlled range of version updates, providing a bala
 
 **Recommendations:**
 
-1. Use the `~>` operator for most gems. For example:
+Use the `~>` operator for most gems. For example:
 
    ```ruby
    gem 'rails', '~> 6.1.0'
    ```
 
    This allows for updates to patch versions (6.1.1, 6.1.2, etc.) but not to minor or major versions. It's equivalent to specifying '>= 6.1.0' and '< 6.2.0'.
-
-2. For patch-level pinning, use the exact version specifier `=`:
-
-   ```ruby
-   gem 'nokogiri', '= 1.11.0'
-   ```
-
-   This locks the gem to the exact version specified, allowing no automatic updates.
-
-3. It is usually best to specify the major, minor, and patch version when using `~>`. This provides a good balance between flexibility and stability. For example:
-
-   ```ruby
-   gem 'another_gem', '~> 3.4.2'  # allows updates to any 3.4.x version, equivalent to '>= 3.4.2' and '< 3.5.0'
-   ```
-
-   However, depending on your project's needs and the gem's update patterns, you might choose to be more or less specific:
-
-   ```ruby
-   gem 'stable_gem', '~> 1.0'  # allows updates to any 1.x version, equivalent to '>= 1.0' and '< 2.0'
-   gem 'critical_gem', '= 2.3.4'  # does not allow even patch updates
-   ```
-
-This approach allows `bundle update` to increase versions according to the specified constraints, providing bug fixes and security updates, while major (and potentially minor) changes require manual updates to the Gemfile. Gems pinned with `=` will not be updated automatically at all.
 
 #### Exceptions and Special Cases
 
