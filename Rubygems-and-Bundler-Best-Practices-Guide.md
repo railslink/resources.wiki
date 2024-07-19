@@ -15,7 +15,6 @@ This guide is intended to complement official Ruby and Bundler documentation, no
     - [Evaluating new Gems](#evaluating-new-gems)
     - [Gemfile Sources](#gemfile-sources)
     - [Version Pinning in Gemfile](#version-pinning-in-gemfile)
-    - [Project Types](#project-types)
     - [Reproducible Installation](#reproducible-installation)
       - [Using a Gemfile.lock](#using-a-gemfilelock)
       - [Vendoring Dependencies](#vendoring-dependencies)
@@ -156,21 +155,13 @@ Some gems don't follow Semantic Versioning ([SemVer](https://semver.org/)) and r
 
 Remember, while these guidelines provide a good starting point, the best pinning strategy can vary based on your specific project needs, the reliability of the gems you're using, and your team's capacity for managing updates.
 
-### Project Types
-
-We'll refer to three types of Ruby projects:
-
-- **Libraries**: Gems published on RubyGems.org and consumed by other projects.
-- **Standalone CLIs**: Gems published on RubyGems.org and consumed as executable programs.
-- **Application projects**: Full Ruby applications developed and deployed by teams.
-
 ### Reproducible Installation
 
 Ensuring reproducible installations is crucial for security and consistency.
 
 #### Using a Gemfile.lock
 
-The `Gemfile.lock` file in Ruby projects serves a similar purpose to `package-lock.json` in npm projects.
+The `Gemfile.lock` file lists all direct and transitive dependencies with their exact versions.
 
 **Recommendations:**
 
