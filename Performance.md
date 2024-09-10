@@ -26,3 +26,4 @@ Related reading
 * [Google SRE Book](https://sre.google/sre-book/table-of-contents/)
 * [DataDog Learning Center](https://learn.datadoghq.com/)
 * [Benchmarking vs Profiling](https://medium.com/nerd-for-tech/benchmarking-and-profiling-6fd2b428f6f0)
+* [The Complete Guide to Rails Performance by Nate Berkopec](https://www.railsspeed.com/)
