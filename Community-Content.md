@@ -7,3 +7,4 @@ Below are a few sources maintained by Ruby on Rails Link members:
 * [Once a Maintainer substack](https://onceamaintainer.substack.com)
 * [Women on Rails Newsletter (International version)](https://womenonrailsinternational.substack.com/)
 * [Women on Rails Newsletter (French version)](https://womenonrails.substack.com/)
+* [Ruby Newbie](https://rubynewbie.org/)
