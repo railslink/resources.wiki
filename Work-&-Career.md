@@ -11,7 +11,6 @@
 * https://rails.42jobs.io/
 * https://remotive.io/find-a-remote-job/
 * https://swissdevjobs.ch/
-* https://www.rubyjobboard.com
 * https://jobs.rubyonrails.org/
 
 ## Lists of Job Sites
