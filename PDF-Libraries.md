@@ -1,4 +1,4 @@
-# HTML to PDF Conversion Alternatives
+**HTML to PDF Conversion Alternatives**
 
 wkhtmltopdf and its dependent libraries have been abandoned since 2020, making them unsafe choices for HTML to PDF conversion. As a result, developers need to consider alternative solutions that are actively maintained and provide reliable PDF generation capabilities.
 
