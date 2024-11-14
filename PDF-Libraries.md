@@ -2,8 +2,6 @@
 
 wkhtmltopdf and its dependent libraries have been abandoned since 2020, making them unsafe choices for HTML to PDF conversion. As a result, developers need to consider alternative solutions that are actively maintained and provide reliable PDF generation capabilities.
 
-## Alternatives
-
 1. **Headless Chrome-based solutions**
    - [Grover](https://github.com/Studiosity/grover)
    - [Ferrum](https://github.com/rubycdp/ferrum)
