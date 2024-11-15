@@ -22,3 +22,4 @@ Choose based on your specific needs, budget, resource constraints, and willingne
 
 Honorable mentions:
 - WickedPDF was great, but is wkhtmltopdf based.
+- If the output can be considered book like then consider calibre.
