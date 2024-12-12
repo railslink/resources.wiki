@@ -42,7 +42,7 @@ Example output:
 	    view_component     2.64.0 2.80.0 ~> 2.64.0  default
 	    webdrivers         5.0.0  5.2.0 ~> 5.0.0   development, test
 
-Additionally, you can use https://railsbump.org to assess which of the gems in your Gemfile support the next version of rails you are planning to upgrade to.
+Additionally, you can use [https://railsbump.org](https://railsbump.org) to assess which of the gems in your Gemfile support the next version of rails you are planning to upgrade to.
 
 I go through each of these one by one and assess what the changes are. If projects are using semver, then the major versions are the most concerning because they introduce breaking changes. The minor versions should only add backwards compatible behavior. When that is true then of the gems above `rack` are the first ones to look at because of the major release difference.
 
