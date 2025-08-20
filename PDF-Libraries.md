@@ -14,6 +14,7 @@ wkhtmltopdf and its dependent libraries have been abandoned since 2020, making t
 
 3. **Commercial solution**
    - [PrinceXML](https://www.princexml.com/) (expensive ~$3,800 for a 1-server license with 12 months upgrades and support)
+     * [DocRaptor](https://docraptor.com/) SaaS/hosted offering of PrinceXML
    - [HexaPDF](https://hexapdf.gettalong.org) (AGPL!, but with commercial license offerings) Can do [form stuff](https://hexapdf.gettalong.org/documentation/interactive-forms/index.html)!
 
 Choose based on your specific needs, budget, resource constraints, and willingness to learn new tools.
