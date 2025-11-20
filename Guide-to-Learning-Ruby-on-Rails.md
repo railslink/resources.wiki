@@ -60,7 +60,7 @@
 * https://object.io/
 
 ## Noteworthy Articles
-* http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
+* https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models
 * https://robots.thoughtbot.com/write-reliable-asynchronous-integration-tests-with-capybara
 
 ## Other curated resource lists
