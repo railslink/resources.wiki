@@ -1,8 +1,8 @@
 # The Rails Upgrade Process
 
-For best results, you should upgrade in three phases:.
+For best results, you should upgrade in three* phases:
 
-0. improve your tests
+0. improve your tests _*(This shouldn't be part of your upgrade process)_
 1. upgrade gems
 2. upgrade rails
 3. upgrade ruby
@@ -44,7 +44,7 @@ Example output:
 
 Additionally, you can use [https://railsbump.org](https://railsbump.org) to assess which of the gems in your Gemfile support the next version of rails you are planning to upgrade to.
 
-I go through each of these one by one and assess what the changes are. If projects are using semver, then the major versions are the most concerning because they introduce breaking changes. The minor versions should only add backwards compatible behavior. When that is true then of the gems above `rack` are the first ones to look at because of the major release difference.
+I go through each of these one by one and assess what the changes are. If projects are using semver, then the major versions are the most concerning because they introduce breaking changes. The minor versions should only add backwards compatible behavior. When that is true then of the gems above `rack` and `spring` are the first ones to look at because of the major release difference.
 
 If the changes mention deprecations, check that you're not using any of those deprecated features.
 
@@ -54,7 +54,7 @@ Otherwise, update the pin, bundle, and run your tests.
 > In practice, your mileage may very. For example, at the time of writing, mail 2.8.0 introduced a config change that made the default options in rails 7.0.4 invalid. The lesson being:there may be gotchas in any version update.
 
 > **[WARNING] Some gems must match the version of another library/gem.**  
-> You do need to be careful about some gems whose versions are not semantic, but instead need to be matched against another project's version. For example, the `rugged` gem needs to match your system's `libgit2` version. Another example:  `activerecord-oracle_enhanced-adapter` needs to match the major/minor version of `rails` that you are using.
+> You do need to be careful about some gems whose versions are not semantic, but instead need to be matched against another project's version. For example, the `lib-vips` gem needs to match your system's `libvips` version. Another example:  `activerecord-oracle_enhanced-adapter` needs to match the major/minor version of `rails` that you are using.
 
 > **[INFO] rubygems.org browser quicksearch**  
 > I have a browser quicksearch to get to the rubygems page for a gem.
@@ -67,8 +67,8 @@ Otherwise, update the pin, bundle, and run your tests.
 
 This step has multiple phases:  
 2.1. Upgrade rails gem  
-2.3 Update configurations  
-2.4 Update defaults  
+2.2. Update configurations  
+2.3. Update defaults  
 
 ### 2.1. Upgrade rails gem
 
@@ -80,13 +80,14 @@ Check what versions are available.
 
 https://rubyonrails.org/category/releases
 
-Change the ruby version pinned in the Gemfile to the next major.minor version of rails that is supported by the ruby that you're using.
+Change the rails version pinned in the Gemfile to the next major.minor version of rails that is supported by the ruby that you're using.
 
 	    rails from->to (ruby)
-	    5.0->5.1 (2.5.x)
-	    5.1->6.0 (2.6.x)
 	    6.0->6.1 (3.0.x)
-	    6.1->7.0 (3.1.x)
+	    6.1->7.0 (3.0.x)
+            7.0->7.1 (3.4.x)
+            7.1->8.0 (3.4.x)
+            8.0->8.1 (3.4.x)
 
 Fastruby.io maintains a table of the ruby/rails compatibility:
 https://www.fastruby.io/blog/ruby/rails/versions/compatibility-table.html
