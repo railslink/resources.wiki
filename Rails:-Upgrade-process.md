@@ -44,7 +44,7 @@ Example output:
 
 Additionally, you can use [https://railsbump.org](https://railsbump.org) to assess which of the gems in your Gemfile support the next version of rails you are planning to upgrade to.
 
-I go through each of these one by one and assess what the changes are. If projects are using semver, then the major versions are the most concerning because they introduce breaking changes. The minor versions should only add backwards compatible behavior. When that is true then of the gems above `rack` and `spring` are the first ones to look at because of the major release difference.
+I go through each of these one by one and assess what the changes are. If projects are using semver, then the major versions are the most concerning because they introduce breaking changes. The minor versions should only add backwards compatible behavior. When that is true then of the gems above `rack`, `libv8-node`, and `spring` are the first ones to look at because of the major release difference.
 
 If the changes mention deprecations, check that you're not using any of those deprecated features.
 
@@ -82,12 +82,14 @@ https://rubyonrails.org/category/releases
 
 Change the rails version pinned in the Gemfile to the next major.minor version of rails that is supported by the ruby that you're using.
 
-	    rails from->to (ruby)
-	    6.0->6.1 (2.7.x)
-	    6.1->7.0 (3.0.x)
+            rails from->to (ruby)
+            6.0->6.1 (2.7.x)
+            6.1->7.0 (3.0.x)
             7.0->7.1 (3.4.x)
             7.1->8.0 (3.4.x)
-            8.0->8.1 (3.4.x)
+            8.0->8.1 (3.4.x)*
+
+            *with rails 8.1.3 you can consider using ruby 4.x
 
 Fastruby.io maintains a table of the ruby/rails compatibility:
 https://www.fastruby.io/blog/ruby/rails/versions/compatibility-table.html
@@ -191,7 +193,7 @@ Now, then: have you upgraded to the latest rails version that is supported by th
 
 Ok, rails is updated as far as it can be for the version of ruby you have. Now you're ready to upgrade ruby itself.
 
-If you're using a ruby version manager (e.g. rbenv/rbenv/asdf), this should be straightforward. Install the new version. Install bundler. Bundle the project, and try your tests and server.
+If you're using a ruby version manager (e.g. rbenv/rv/rvm/asdf/mise), this should be straightforward. Install the new version. Install bundler. Bundle the project, and try your tests and server.
 
 If you're using docker, you can update your Dockerfile accordingly and rebuild.
 
