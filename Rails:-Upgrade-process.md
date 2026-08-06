@@ -87,7 +87,7 @@ Change the rails version pinned in the Gemfile to the next major.minor version o
             6.1->7.0 (3.0.x)
             7.0->7.1 (3.4.x)
             7.1->7.2 (3.4.x)
-            7.1->8.0 (3.4.x)
+            7.2->8.0 (3.4.x)
             8.0->8.1 (3.4.x)*
 
             *with rails 8.1.3 you can consider using ruby 4.x
