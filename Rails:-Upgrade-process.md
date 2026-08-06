@@ -83,7 +83,7 @@ https://rubyonrails.org/category/releases
 Change the rails version pinned in the Gemfile to the next major.minor version of rails that is supported by the ruby that you're using.
 
 	    rails from->to (ruby)
-	    6.0->6.1 (3.0.x)
+	    6.0->6.1 (2.7.x)
 	    6.1->7.0 (3.0.x)
             7.0->7.1 (3.4.x)
             7.1->8.0 (3.4.x)
