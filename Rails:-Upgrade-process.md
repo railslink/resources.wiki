@@ -54,7 +54,7 @@ Otherwise, update the pin, bundle, and run your tests.
 > In practice, your mileage may very. For example, at the time of writing, mail 2.8.0 introduced a config change that made the default options in rails 7.0.4 invalid. The lesson being:there may be gotchas in any version update.
 
 > **[WARNING] Some gems must match the version of another library/gem.**  
-> You do need to be careful about some gems whose versions are not semantic, but instead need to be matched against another project's version. For example, the `lib-vips` gem needs to match your system's `libvips` version. Another example:  `activerecord-oracle_enhanced-adapter` needs to match the major/minor version of `rails` that you are using.
+> You do need to be careful about some gems whose versions are not semantic, but instead need to be matched against another project's version. For example, the `ruby-vips` gem needs to match your system's `libvips` version. Another example:  `activerecord-oracle_enhanced-adapter` needs to match the major/minor version of `rails` that you are using.
 
 > **[INFO] rubygems.org browser quicksearch**  
 > I have a browser quicksearch to get to the rubygems page for a gem.
@@ -86,6 +86,7 @@ Change the rails version pinned in the Gemfile to the next major.minor version o
             6.0->6.1 (2.7.x)
             6.1->7.0 (3.0.x)
             7.0->7.1 (3.4.x)
+            7.1->7.2 (3.4.x)
             7.1->8.0 (3.4.x)
             8.0->8.1 (3.4.x)*
 
