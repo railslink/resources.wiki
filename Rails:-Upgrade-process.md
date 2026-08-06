@@ -2,7 +2,7 @@
 
 For best results, you should upgrade in three* phases:
 
-0. improve your tests _*(This shouldn't be part of your upgrade process)_
+0. improve your tests _*(This should be part of your day to day, not the upgrade process)_
 1. upgrade gems
 2. upgrade rails
 3. upgrade ruby
