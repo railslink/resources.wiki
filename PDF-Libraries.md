@@ -4,8 +4,9 @@ wkhtmltopdf and its dependent libraries have been abandoned since 2020, making t
 
 ## 1. **HTML based pdf generation**
 
-### 1.a. Non-browser libraries
+### 1.a. Non-browser tooling
    - [sghtmltopdf](https://github.com/waka/sghtmltopdf)
+   - [gotenberg](https://github.com/gotenberg/gotenberg)
 
 ### 1.b. Headless Chrome-based solutions**
    - [Grover](https://github.com/Studiosity/grover)
